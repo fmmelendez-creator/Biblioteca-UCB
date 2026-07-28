@@ -1,0 +1,32 @@
+#: locale=en
+
+## Media
+
+### Title
+panorama_F85E06D7_ECA6_A838_41DF_B8A492FA5D2E.label = 1 Entrada Primcipal
+panorama_FF1C30C7_ECA6_A818_41EC_D6781402F228.label = 2 vestíbulo 
+panorama_FF67BA4E_ECA6_9828_41D5_B825CC54EDD5.label = 3 Vestíbulo 
+panorama_FF67732D_ECA6_6868_41EA_0B2B1FF6509C.label = 4 Sala Colección Teológica 
+panorama_FF674C1A_ECA6_7828_41C1_ACFD43D44E9D.label = 5 Sala Colecciones Especiales
+panorama_FF672470_ECA6_68F8_41D1_15865A076E85.label = 6 Vestíbulo 3r piso
+panorama_FF675D3C_ECA5_9868_41EA_177E8428F578.label = 7 3rp Sala Información Circula
+panorama_FF67060E_ECA5_A828_41B2_555F16DDD35B.label = 8 3rp Sala Est Históricos 
+
+## Skin
+
+### Image
+Image_0435F73B_2D0F_4BF4_4181_65F86A8DAC19.url = skin/Image_0435F73B_2D0F_4BF4_4181_65F86A8DAC19_en.jpg
+
+### Label
+Label_22BB22F4_3075_D173_41BB_3ACDC6CCCC83.text = Centro Dra. Margot Arce de Vazquez 
+Label_22BB32F4_3075_D173_4191_C8B45B85DEB8.text = Universitaria - Bayamón
+
+### Multiline Text
+HTMLText_29DD1615_3597_79DF_41C4_7593739E5260.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:14px;font-family:'Oswald Regular';"><I>Company Name</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:14px;font-family:'Oswald Regular';"><I>www.loremipsum.com</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:14px;font-family:'Oswald Regular';"><I>info@loremipsum.com</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:14px;font-family:'Oswald Regular';"><I>Tlf.: +11 111 111 111</I></SPAN></SPAN></DIV></div>
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Biblioteca UCB
